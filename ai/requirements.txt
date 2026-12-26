@@ -1,0 +1,2 @@
+# Placeholder requirements for the future FastAPI AI service (ai/).
+# Do not install Python packages during the frontend foundation phase.

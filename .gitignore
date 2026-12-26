@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+web/node_modules/
+
+# Next.js build output
+.next/
+web/.next/
+out/
+web/out/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+web/.env
+web/.env.*
+!web/.env.example
+ai/.env
+ai/.env.*
+!ai/.env.example
+
+# Python (future ai/ service)
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Logs & OS
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+*.tsbuildinfo
+web/*.tsbuildinfo
+
+# IDE
+.vscode/
+.idea/

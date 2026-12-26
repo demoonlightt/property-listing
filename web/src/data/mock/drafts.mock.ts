@@ -1,0 +1,93 @@
+import type { TelegramDraft } from "@/schemas/draft.schema";
+
+export const MOCK_DRAFTS: TelegramDraft[] = [
+  {
+    id: "draft-001",
+    telegramMessageId: "tg-msg-90124",
+    senderName: "Hendra Wijaya (Bot Pribadi)",
+    receivedAt: "2026-12-26T08:15:00Z",
+    rawMessage:
+      "Dijual cepat rumah siap huni Bintaro dekat sektor 7\n850jt nego tipis\nLT 90 LB 110 SHM IMB\nKT 3 KM 2 listrik 2200\nMasuk 2 mobil, bebas banjir\nOwner: Pak Joko\n081299001122\nhttps://maps.app.goo.gl/contohBintaro7",
+    photos: [
+      "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80",
+    ],
+    parsed: {
+      title: "Rumah siap huni Bintaro dekat sektor 7",
+      price: 850_000_000,
+      priceType: "NEGO",
+      district: "Bintaro",
+      landArea: 90,
+      buildingArea: 110,
+      bedrooms: 3,
+      bathrooms: 2,
+      electricity: 2200,
+      certificate: "SHM",
+      buildingPermit: "IMB",
+      projectType: "SECOND",
+      roadAccess: "2_MOBIL",
+      ownerName: "Pak Joko",
+      ownerPhone: "081299001122",
+      exactMapsUrl: "https://maps.app.goo.gl/contohBintaro7",
+    },
+    missingFields: [],
+    status: "PENDING_REVIEW",
+  },
+  {
+    id: "draft-002",
+    telegramMessageId: "tg-msg-90125",
+    senderName: "Hendra Wijaya (Bot Pribadi)",
+    receivedAt: "2026-12-25T16:40:00Z",
+    rawMessage:
+      "Info titipan Ciputat baru gress\nLT 72 LB 60\nKT 2 KM 1 SHM\nHarga nanti menyusul tunggu konfirmasi pemilik, shareloc belum dikirim.",
+    photos: [
+      "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=900&q=80",
+    ],
+    parsed: {
+      title: "Rumah baru gress Ciputat",
+      district: "Ciputat",
+      landArea: 72,
+      buildingArea: 60,
+      bedrooms: 2,
+      bathrooms: 1,
+      certificate: "SHM",
+      projectType: "BARU",
+    },
+    missingFields: [
+      "Harga tayang",
+      "Nomor pemilik (owner)",
+      "Link shareloc Google Maps",
+    ],
+    status: "PENDING_REVIEW",
+  },
+  {
+    id: "draft-003",
+    telegramMessageId: "tg-msg-90126",
+    senderName: "Hendra Wijaya (Bot Pribadi)",
+    receivedAt: "2026-12-24T11:20:00Z",
+    rawMessage:
+      "Cluster minimalis Pamulang Timur 1.1M nett\nLT 100 LB 95 KT 3 KM 2\nListrik 2200 SHM PBG\nAkses 2 mobil papasan\nPemilik: Ibu Lina 081377889900\nhttps://maps.app.goo.gl/contohPamulang",
+    photos: [
+      "https://images.unsplash.com/photo-1572120360610-d971b9d7767c?auto=format&fit=crop&w=900&q=80",
+    ],
+    parsed: {
+      title: "Cluster minimalis Pamulang Timur",
+      price: 1_100_000_000,
+      priceType: "NETT",
+      district: "Pamulang",
+      landArea: 100,
+      buildingArea: 95,
+      bedrooms: 3,
+      bathrooms: 2,
+      electricity: 2200,
+      certificate: "SHM",
+      buildingPermit: "PBG",
+      roadAccess: "2_MOBIL",
+      ownerName: "Ibu Lina",
+      ownerPhone: "081377889900",
+      exactMapsUrl: "https://maps.app.goo.gl/contohPamulang",
+    },
+    missingFields: [],
+    status: "PENDING_REVIEW",
+  },
+];
